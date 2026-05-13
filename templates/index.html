@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Image Caption Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Image Caption Generator</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Generate Caption</button>
+    </form>
+
+    {% if caption %}
+        <div class="result">
+            <h2>Caption:</h2>
+            <p>{{ caption }}</p>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
